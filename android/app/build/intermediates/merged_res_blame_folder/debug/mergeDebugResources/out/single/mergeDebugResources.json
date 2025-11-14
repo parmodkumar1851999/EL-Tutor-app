@@ -1,0 +1,314 @@
+[
+    {
+        "merged": "com.eltutor.app-debug-58:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.eltutor.app-main-60:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/mipmap-xxxhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.eltutor.app-main-60:/mipmap-xxxhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/mipmap-mdpi_ic_launcher_foreground.png.flat",
+        "source": "com.eltutor.app-main-60:/mipmap-mdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/drawable-mdpi_node_modules_reactnativedropdownpicker_src_themes_light_icons_close.png.flat",
+        "source": "com.eltutor.app-main-60:/drawable-mdpi/node_modules_reactnativedropdownpicker_src_themes_light_icons_close.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/drawable-mdpi_src_assets_images_camera.png.flat",
+        "source": "com.eltutor.app-main-60:/drawable-mdpi/src_assets_images_camera.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.eltutor.app-main-60:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/drawable-mdpi_src_assets_images_searchicon.png.flat",
+        "source": "com.eltutor.app-main-60:/drawable-mdpi/src_assets_images_searchicon.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/mipmap-mdpi_ic_launcher_background.png.flat",
+        "source": "com.eltutor.app-main-60:/mipmap-mdpi/ic_launcher_background.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/mipmap-xhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.eltutor.app-main-60:/mipmap-xhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/drawable-mdpi_src_assets_images_teachericon.png.flat",
+        "source": "com.eltutor.app-main-60:/drawable-mdpi/src_assets_images_teachericon.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/drawable_rn_edit_text_material.xml.flat",
+        "source": "com.eltutor.app-main-60:/drawable/rn_edit_text_material.xml"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/drawable-mdpi_src_assets_images_tabhome.png.flat",
+        "source": "com.eltutor.app-main-60:/drawable-mdpi/src_assets_images_tabhome.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/drawable-mdpi_src_assets_images_banner1.png.flat",
+        "source": "com.eltutor.app-main-60:/drawable-mdpi/src_assets_images_banner1.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/drawable-mdpi_node_modules_reactnativedropdownpicker_src_themes_light_icons_tick.png.flat",
+        "source": "com.eltutor.app-main-60:/drawable-mdpi/node_modules_reactnativedropdownpicker_src_themes_light_icons_tick.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/drawable-mdpi_src_assets_images_home.png.flat",
+        "source": "com.eltutor.app-main-60:/drawable-mdpi/src_assets_images_home.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/drawable-mdpi_node_modules_reactnavigation_elements_src_assets_backicon.png.flat",
+        "source": "com.eltutor.app-main-60:/drawable-mdpi/node_modules_reactnavigation_elements_src_assets_backicon.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/drawable-mdpi_src_assets_images_tabnote.png.flat",
+        "source": "com.eltutor.app-main-60:/drawable-mdpi/src_assets_images_tabnote.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/drawable-mdpi_node_modules_reactnativedropdownpicker_src_themes_dark_icons_arrowdown.png.flat",
+        "source": "com.eltutor.app-main-60:/drawable-mdpi/node_modules_reactnativedropdownpicker_src_themes_dark_icons_arrowdown.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/mipmap-xxhdpi_ic_launcher_background.png.flat",
+        "source": "com.eltutor.app-main-60:/mipmap-xxhdpi/ic_launcher_background.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/drawable-mdpi_src_assets_images_tabprofile.png.flat",
+        "source": "com.eltutor.app-main-60:/drawable-mdpi/src_assets_images_tabprofile.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.eltutor.app-main-60:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/drawable-mdpi_node_modules_reactnativedropdownpicker_src_themes_dark_icons_close.png.flat",
+        "source": "com.eltutor.app-main-60:/drawable-mdpi/node_modules_reactnativedropdownpicker_src_themes_dark_icons_close.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/drawable-mdpi_node_modules_reactnativepaper_src_assets_backchevron.png.flat",
+        "source": "com.eltutor.app-main-60:/drawable-mdpi/node_modules_reactnativepaper_src_assets_backchevron.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/drawable-mdpi_src_assets_images_logo.png.flat",
+        "source": "com.eltutor.app-main-60:/drawable-mdpi/src_assets_images_logo.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/drawable-mdpi_src_assets_images_logout.png.flat",
+        "source": "com.eltutor.app-main-60:/drawable-mdpi/src_assets_images_logout.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.eltutor.app-main-60:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/drawable-xxxhdpi_node_modules_reactnavigation_elements_src_assets_backicon.png.flat",
+        "source": "com.eltutor.app-main-60:/drawable-xxxhdpi/node_modules_reactnavigation_elements_src_assets_backicon.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/drawable-mdpi_src_assets_images_uparrow.png.flat",
+        "source": "com.eltutor.app-main-60:/drawable-mdpi/src_assets_images_uparrow.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/mipmap-hdpi_ic_launcher_monochrome.png.flat",
+        "source": "com.eltutor.app-main-60:/mipmap-hdpi/ic_launcher_monochrome.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/drawable-mdpi_src_assets_images_check.png.flat",
+        "source": "com.eltutor.app-main-60:/drawable-mdpi/src_assets_images_check.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/drawable-mdpi_src_assets_images_phone.png.flat",
+        "source": "com.eltutor.app-main-60:/drawable-mdpi/src_assets_images_phone.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.eltutor.app-main-60:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/mipmap-xxxhdpi_ic_launcher_monochrome.png.flat",
+        "source": "com.eltutor.app-main-60:/mipmap-xxxhdpi/ic_launcher_monochrome.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/drawable-mdpi_src_assets_images_editprofile.png.flat",
+        "source": "com.eltutor.app-main-60:/drawable-mdpi/src_assets_images_editprofile.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.eltutor.app-main-60:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/drawable-mdpi_src_assets_images_downarrow.png.flat",
+        "source": "com.eltutor.app-main-60:/drawable-mdpi/src_assets_images_downarrow.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/drawable-mdpi_src_assets_images_thumbnail.png.flat",
+        "source": "com.eltutor.app-main-60:/drawable-mdpi/src_assets_images_thumbnail.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/drawable-xhdpi_src_assets_images_ic_blue_setting.png.flat",
+        "source": "com.eltutor.app-main-60:/drawable-xhdpi/src_assets_images_ic_blue_setting.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/drawable-mdpi_src_assets_images_sidearrow.png.flat",
+        "source": "com.eltutor.app-main-60:/drawable-mdpi/src_assets_images_sidearrow.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/drawable-mdpi_src_assets_images_banner2.png.flat",
+        "source": "com.eltutor.app-main-60:/drawable-mdpi/src_assets_images_banner2.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/drawable-mdpi_src_assets_images_privacy.png.flat",
+        "source": "com.eltutor.app-main-60:/drawable-mdpi/src_assets_images_privacy.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/drawable-mdpi_node_modules_reactnativedropdownpicker_src_themes_dark_icons_arrowup.png.flat",
+        "source": "com.eltutor.app-main-60:/drawable-mdpi/node_modules_reactnativedropdownpicker_src_themes_dark_icons_arrowup.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/drawable-mdpi_src_assets_images_profilepic.png.flat",
+        "source": "com.eltutor.app-main-60:/drawable-mdpi/src_assets_images_profilepic.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/mipmap-hdpi_ic_launcher_foreground.png.flat",
+        "source": "com.eltutor.app-main-60:/mipmap-hdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/drawable-mdpi_src_assets_images_ic_back.png.flat",
+        "source": "com.eltutor.app-main-60:/drawable-mdpi/src_assets_images_ic_back.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/drawable-mdpi_node_modules_reactnativedropdownpicker_src_themes_light_icons_arrowup.png.flat",
+        "source": "com.eltutor.app-main-60:/drawable-mdpi/node_modules_reactnativedropdownpicker_src_themes_light_icons_arrowup.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/drawable-mdpi_src_assets_images_bell.png.flat",
+        "source": "com.eltutor.app-main-60:/drawable-mdpi/src_assets_images_bell.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/drawable-mdpi_src_assets_images_rightarrow.png.flat",
+        "source": "com.eltutor.app-main-60:/drawable-mdpi/src_assets_images_rightarrow.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/mipmap-xxhdpi_ic_launcher_monochrome.png.flat",
+        "source": "com.eltutor.app-main-60:/mipmap-xxhdpi/ic_launcher_monochrome.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/mipmap-xhdpi_ic_launcher_monochrome.png.flat",
+        "source": "com.eltutor.app-main-60:/mipmap-xhdpi/ic_launcher_monochrome.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/drawable-mdpi_src_assets_images_termcondition.png.flat",
+        "source": "com.eltutor.app-main-60:/drawable-mdpi/src_assets_images_termcondition.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/drawable-mdpi_node_modules_reactnavigation_elements_src_assets_backiconmask.png.flat",
+        "source": "com.eltutor.app-main-60:/drawable-mdpi/node_modules_reactnavigation_elements_src_assets_backiconmask.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/mipmap-mdpi_ic_launcher_monochrome.png.flat",
+        "source": "com.eltutor.app-main-60:/mipmap-mdpi/ic_launcher_monochrome.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.eltutor.app-main-60:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/drawable-mdpi_src_assets_images_banner3.png.flat",
+        "source": "com.eltutor.app-main-60:/drawable-mdpi/src_assets_images_banner3.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/drawable-mdpi_src_assets_images_checkimg.png.flat",
+        "source": "com.eltutor.app-main-60:/drawable-mdpi/src_assets_images_checkimg.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/drawable-hdpi_node_modules_reactnavigation_elements_src_assets_backicon.png.flat",
+        "source": "com.eltutor.app-main-60:/drawable-hdpi/node_modules_reactnavigation_elements_src_assets_backicon.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.eltutor.app-main-60:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.eltutor.app-main-60:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/drawable-mdpi_node_modules_reactnativedropdownpicker_src_themes_light_icons_arrowdown.png.flat",
+        "source": "com.eltutor.app-main-60:/drawable-mdpi/node_modules_reactnativedropdownpicker_src_themes_light_icons_arrowdown.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.eltutor.app-main-60:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/drawable-mdpi_src_assets_images_line.png.flat",
+        "source": "com.eltutor.app-main-60:/drawable-mdpi/src_assets_images_line.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/mipmap-xxxhdpi_ic_launcher_background.png.flat",
+        "source": "com.eltutor.app-main-60:/mipmap-xxxhdpi/ic_launcher_background.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/mipmap-xhdpi_ic_launcher_background.png.flat",
+        "source": "com.eltutor.app-main-60:/mipmap-xhdpi/ic_launcher_background.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/drawable-xhdpi_node_modules_reactnavigation_elements_src_assets_backicon.png.flat",
+        "source": "com.eltutor.app-main-60:/drawable-xhdpi/node_modules_reactnavigation_elements_src_assets_backicon.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/drawable-mdpi_src_assets_images_studenticon.png.flat",
+        "source": "com.eltutor.app-main-60:/drawable-mdpi/src_assets_images_studenticon.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/drawable-mdpi_node_modules_reactnativedropdownpicker_src_themes_dark_icons_tick.png.flat",
+        "source": "com.eltutor.app-main-60:/drawable-mdpi/node_modules_reactnativedropdownpicker_src_themes_dark_icons_tick.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.eltutor.app-main-60:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/drawable-mdpi_src_assets_images_helpsupport.png.flat",
+        "source": "com.eltutor.app-main-60:/drawable-mdpi/src_assets_images_helpsupport.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/mipmap-xxhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.eltutor.app-main-60:/mipmap-xxhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/drawable-mdpi_src_assets_images_view.png.flat",
+        "source": "com.eltutor.app-main-60:/drawable-mdpi/src_assets_images_view.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/drawable-xxhdpi_node_modules_reactnavigation_elements_src_assets_backicon.png.flat",
+        "source": "com.eltutor.app-main-60:/drawable-xxhdpi/node_modules_reactnavigation_elements_src_assets_backicon.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/drawable-mdpi_src_assets_images_loading.gif.flat",
+        "source": "com.eltutor.app-main-60:/drawable-mdpi/src_assets_images_loading.gif"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/drawable-mdpi_src_assets_images_hide.png.flat",
+        "source": "com.eltutor.app-main-60:/drawable-mdpi/src_assets_images_hide.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/drawable-mdpi_src_assets_images_errorinternnetgif.gif.flat",
+        "source": "com.eltutor.app-main-60:/drawable-mdpi/src_assets_images_errorinternnetgif.gif"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/mipmap-hdpi_ic_launcher_background.png.flat",
+        "source": "com.eltutor.app-main-60:/mipmap-hdpi/ic_launcher_background.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/drawable-mdpi_src_assets_images_paymentimg.png.flat",
+        "source": "com.eltutor.app-main-60:/drawable-mdpi/src_assets_images_paymentimg.png"
+    },
+    {
+        "merged": "com.eltutor.app-debug-58:/drawable-mdpi_src_assets_images_leftarrow.png.flat",
+        "source": "com.eltutor.app-main-60:/drawable-mdpi/src_assets_images_leftarrow.png"
+    }
+]

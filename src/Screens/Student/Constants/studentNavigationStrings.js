@@ -1,0 +1,23 @@
+export default {
+    TAB_ROUTES:"tabRoutes",
+    ON_BOARDING1: 'onBoarding1',
+    ON_BOARDING2: 'onBoarding2',
+    ON_BOARDING3: 'onBoarding3',
+    INITIAL_AUTH: "initialAuth",
+    LOGIN: "login",
+    LOGIN1: "login1",
+    SIGNUP1: "signup1",
+    SIGNUP2: "signup2",
+    SIGNUP3: "signup3",
+    OTP_VERIFICATION: "otpVerification",
+    FORGOT_PASSWORD: "forgotPassword",
+    HOME:"home",
+    SEARCH:"Search",
+    POST:"Post",
+    NOTIFICATION:"Notification",
+    PROFILE:"Profile",
+    CATEGORIES:"categories",
+    BOOK_SELECTIONS:"bookSelections",
+    ANIMATION:"animation",
+    SPLASH:"Splash"
+}

@@ -1,0 +1,639 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.eltutor"
+4    android:versionCode="8"
+5    android:versionName="8.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="23"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->/Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/android/app/src/main/AndroidManifest.xml:3:5-67
+11-->/Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/android/app/src/main/AndroidManifest.xml:3:22-64
+12    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+12-->/Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/android/app/src/main/AndroidManifest.xml:4:5-76
+12-->/Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/android/app/src/main/AndroidManifest.xml:4:22-74
+13    <uses-permission android:name="android.permission.ACCESS_NOTIFICATION_POLICY" />
+13-->/Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/android/app/src/main/AndroidManifest.xml:5:5-84
+13-->/Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/android/app/src/main/AndroidManifest.xml:5:22-82
+14    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+14-->/Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/android/app/src/main/AndroidManifest.xml:6:5-75
+14-->/Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/android/app/src/main/AndroidManifest.xml:6:22-73
+15    <uses-permission android:name="android.permission.CAMERA" />
+15-->/Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/android/app/src/main/AndroidManifest.xml:7:5-64
+15-->/Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/android/app/src/main/AndroidManifest.xml:7:22-62
+16
+17    <uses-feature
+17-->/Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/android/app/src/main/AndroidManifest.xml:8:5-85
+18        android:name="android.hardware.camera"
+18-->/Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/android/app/src/main/AndroidManifest.xml:8:19-57
+19        android:required="false" />
+19-->/Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/android/app/src/main/AndroidManifest.xml:8:58-82
+20    <uses-feature
+20-->/Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/android/app/src/main/AndroidManifest.xml:9:5-91
+21        android:name="android.hardware.camera.front"
+21-->/Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/android/app/src/main/AndroidManifest.xml:9:19-63
+22        android:required="false" />
+22-->/Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/android/app/src/main/AndroidManifest.xml:9:64-88
+23
+24    <uses-permission android:name="android.permission.INTERNET" />
+24-->/Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/android/app/src/main/AndroidManifest.xml:3:5-67
+24-->/Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/android/app/src/main/AndroidManifest.xml:3:22-64
+25    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+25-->/Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/android/app/src/main/AndroidManifest.xml:11:5-79
+25-->/Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/android/app/src/main/AndroidManifest.xml:11:22-76
+26    <uses-permission android:name="android.permission.USE_BIOMETRIC" />
+26-->/Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/android/app/src/main/AndroidManifest.xml:12:5-72
+26-->/Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/android/app/src/main/AndroidManifest.xml:12:22-69
+27    <uses-permission android:name="android.permission.USE_FINGERPRINT" />
+27-->/Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/android/app/src/main/AndroidManifest.xml:13:1-70
+27-->/Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/android/app/src/main/AndroidManifest.xml:13:18-67
+28    <uses-permission android:name="android.permission.WAKE_LOCK" />
+28-->[:react-native-firebase_messaging] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:8:5-68
+28-->[:react-native-firebase_messaging] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:8:22-65
+29
+30    <queries>
+30-->[:react-native-image-crop-picker] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/react-native-image-crop-picker/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:7:5-11:15
+31        <intent>
+31-->[:react-native-image-crop-picker] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/react-native-image-crop-picker/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:8:9-10:18
+32            <action android:name="android.media.action.IMAGE_CAPTURE" />
+32-->[:react-native-image-crop-picker] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/react-native-image-crop-picker/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:9:13-73
+32-->[:react-native-image-crop-picker] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/react-native-image-crop-picker/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:9:21-70
+33        </intent>
+34        <intent>
+34-->[com.razorpay:standard-core:1.6.56] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/819d35fc39d87f1a5b202c7c87ec7b24/transformed/jetified-standard-core-1.6.56/AndroidManifest.xml:11:9-17:18
+35            <action android:name="android.intent.action.VIEW" />
+35-->[com.razorpay:standard-core:1.6.56] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/819d35fc39d87f1a5b202c7c87ec7b24/transformed/jetified-standard-core-1.6.56/AndroidManifest.xml:12:13-65
+35-->[com.razorpay:standard-core:1.6.56] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/819d35fc39d87f1a5b202c7c87ec7b24/transformed/jetified-standard-core-1.6.56/AndroidManifest.xml:12:21-62
+36
+37            <data
+37-->[com.razorpay:standard-core:1.6.56] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/819d35fc39d87f1a5b202c7c87ec7b24/transformed/jetified-standard-core-1.6.56/AndroidManifest.xml:14:13-16:38
+38                android:mimeType="*/*"
+38-->[com.razorpay:standard-core:1.6.56] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/819d35fc39d87f1a5b202c7c87ec7b24/transformed/jetified-standard-core-1.6.56/AndroidManifest.xml:15:17-39
+39                android:scheme="*" />
+39-->[com.razorpay:standard-core:1.6.56] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/819d35fc39d87f1a5b202c7c87ec7b24/transformed/jetified-standard-core-1.6.56/AndroidManifest.xml:16:17-35
+40        </intent>
+41        <intent>
+41-->[com.razorpay:standard-core:1.6.56] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/819d35fc39d87f1a5b202c7c87ec7b24/transformed/jetified-standard-core-1.6.56/AndroidManifest.xml:18:9-27:18
+42            <action android:name="android.intent.action.VIEW" />
+42-->[com.razorpay:standard-core:1.6.56] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/819d35fc39d87f1a5b202c7c87ec7b24/transformed/jetified-standard-core-1.6.56/AndroidManifest.xml:12:13-65
+42-->[com.razorpay:standard-core:1.6.56] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/819d35fc39d87f1a5b202c7c87ec7b24/transformed/jetified-standard-core-1.6.56/AndroidManifest.xml:12:21-62
+43
+44            <category android:name="android.intent.category.BROWSABLE" />
+44-->[com.razorpay:standard-core:1.6.56] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/819d35fc39d87f1a5b202c7c87ec7b24/transformed/jetified-standard-core-1.6.56/AndroidManifest.xml:21:13-74
+44-->[com.razorpay:standard-core:1.6.56] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/819d35fc39d87f1a5b202c7c87ec7b24/transformed/jetified-standard-core-1.6.56/AndroidManifest.xml:21:23-71
+45
+46            <data
+46-->[com.razorpay:standard-core:1.6.56] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/819d35fc39d87f1a5b202c7c87ec7b24/transformed/jetified-standard-core-1.6.56/AndroidManifest.xml:14:13-16:38
+47                android:host="pay"
+48                android:mimeType="*/*"
+48-->[com.razorpay:standard-core:1.6.56] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/819d35fc39d87f1a5b202c7c87ec7b24/transformed/jetified-standard-core-1.6.56/AndroidManifest.xml:15:17-39
+49                android:scheme="upi" />
+49-->[com.razorpay:standard-core:1.6.56] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/819d35fc39d87f1a5b202c7c87ec7b24/transformed/jetified-standard-core-1.6.56/AndroidManifest.xml:16:17-35
+50        </intent>
+51        <intent>
+51-->[com.razorpay:standard-core:1.6.56] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/819d35fc39d87f1a5b202c7c87ec7b24/transformed/jetified-standard-core-1.6.56/AndroidManifest.xml:28:9-30:18
+52            <action android:name="android.intent.action.MAIN" />
+52-->/Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/android/app/src/main/AndroidManifest.xml:35:13-65
+52-->/Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/android/app/src/main/AndroidManifest.xml:35:21-62
+53        </intent>
+54        <intent>
+54-->[com.razorpay:standard-core:1.6.56] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/819d35fc39d87f1a5b202c7c87ec7b24/transformed/jetified-standard-core-1.6.56/AndroidManifest.xml:31:9-35:18
+55            <action android:name="android.intent.action.SEND" />
+55-->[com.razorpay:standard-core:1.6.56] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/819d35fc39d87f1a5b202c7c87ec7b24/transformed/jetified-standard-core-1.6.56/AndroidManifest.xml:32:13-65
+55-->[com.razorpay:standard-core:1.6.56] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/819d35fc39d87f1a5b202c7c87ec7b24/transformed/jetified-standard-core-1.6.56/AndroidManifest.xml:32:21-62
+56
+57            <data android:mimeType="*/*" />
+57-->[com.razorpay:standard-core:1.6.56] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/819d35fc39d87f1a5b202c7c87ec7b24/transformed/jetified-standard-core-1.6.56/AndroidManifest.xml:14:13-16:38
+57-->[com.razorpay:standard-core:1.6.56] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/819d35fc39d87f1a5b202c7c87ec7b24/transformed/jetified-standard-core-1.6.56/AndroidManifest.xml:15:17-39
+58        </intent>
+59        <intent>
+59-->[com.razorpay:standard-core:1.6.56] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/819d35fc39d87f1a5b202c7c87ec7b24/transformed/jetified-standard-core-1.6.56/AndroidManifest.xml:36:9-38:18
+60            <action android:name="rzp.device_token.share" />
+60-->[com.razorpay:standard-core:1.6.56] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/819d35fc39d87f1a5b202c7c87ec7b24/transformed/jetified-standard-core-1.6.56/AndroidManifest.xml:37:13-61
+60-->[com.razorpay:standard-core:1.6.56] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/819d35fc39d87f1a5b202c7c87ec7b24/transformed/jetified-standard-core-1.6.56/AndroidManifest.xml:37:21-58
+61        </intent>
+62    </queries>
+63
+64    <uses-permission
+64-->[:react-native-image-crop-picker] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/react-native-image-crop-picker/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:13:5-15:38
+65        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+65-->[:react-native-image-crop-picker] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/react-native-image-crop-picker/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:14:9-65
+66        android:maxSdkVersion="29" />
+66-->[:react-native-image-crop-picker] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/react-native-image-crop-picker/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:15:9-35
+67    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+68    <!--
+69    This manifest file is used only by Gradle to configure debug-only capabilities
+70    for React Native Apps.
+71    -->
+72    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" /> <!-- Required by older versions of Google Play services to create IID tokens -->
+72-->[com.facebook.react:react-android:0.74.7] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/c4d83ad8aab890a0f400e5dee644e36e/transformed/jetified-react-android-0.74.7-debug/AndroidManifest.xml:16:5-78
+72-->[com.facebook.react:react-android:0.74.7] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/c4d83ad8aab890a0f400e5dee644e36e/transformed/jetified-react-android-0.74.7-debug/AndroidManifest.xml:16:22-75
+73    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE" />
+73-->[com.google.firebase:firebase-messaging:25.0.1] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/dca0314f84d002584b158045db65be47/transformed/jetified-firebase-messaging-25.0.1/AndroidManifest.xml:26:5-82
+73-->[com.google.firebase:firebase-messaging:25.0.1] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/dca0314f84d002584b158045db65be47/transformed/jetified-firebase-messaging-25.0.1/AndroidManifest.xml:26:22-79
+74
+75    <uses-feature
+75-->[com.google.android.gms:play-services-maps:17.0.0] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/57978269cca029fd439cc27f8328dfc0/transformed/jetified-play-services-maps-17.0.0/AndroidManifest.xml:26:5-28:35
+76        android:glEsVersion="0x00020000"
+76-->[com.google.android.gms:play-services-maps:17.0.0] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/57978269cca029fd439cc27f8328dfc0/transformed/jetified-play-services-maps-17.0.0/AndroidManifest.xml:27:9-41
+77        android:required="true" />
+77-->[com.google.android.gms:play-services-maps:17.0.0] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/57978269cca029fd439cc27f8328dfc0/transformed/jetified-play-services-maps-17.0.0/AndroidManifest.xml:28:9-32
+78
+79    <permission
+79-->[androidx.core:core:1.9.0] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/05afb1331d782d8099c4efe9fa7da965/transformed/core-1.9.0/AndroidManifest.xml:22:5-24:47
+80        android:name="com.eltutor.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+80-->[androidx.core:core:1.9.0] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/05afb1331d782d8099c4efe9fa7da965/transformed/core-1.9.0/AndroidManifest.xml:23:9-81
+81        android:protectionLevel="signature" />
+81-->[androidx.core:core:1.9.0] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/05afb1331d782d8099c4efe9fa7da965/transformed/core-1.9.0/AndroidManifest.xml:24:9-44
+82
+83    <uses-permission android:name="com.eltutor.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+83-->[androidx.core:core:1.9.0] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/05afb1331d782d8099c4efe9fa7da965/transformed/core-1.9.0/AndroidManifest.xml:26:5-97
+83-->[androidx.core:core:1.9.0] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/05afb1331d782d8099c4efe9fa7da965/transformed/core-1.9.0/AndroidManifest.xml:26:22-94
+84
+85    <application
+85-->/Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/android/app/src/main/AndroidManifest.xml:18:5-42:19
+86        android:name="com.eltutor.MainApplication"
+86-->/Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/android/app/src/main/AndroidManifest.xml:19:7-38
+87        android:allowBackup="false"
+87-->/Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/android/app/src/main/AndroidManifest.xml:23:7-34
+88        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+88-->[androidx.core:core:1.9.0] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/05afb1331d782d8099c4efe9fa7da965/transformed/core-1.9.0/AndroidManifest.xml:28:18-86
+89        android:debuggable="true"
+90        android:extractNativeLibs="false"
+91        android:icon="@mipmap/ic_launcher"
+91-->/Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/android/app/src/main/AndroidManifest.xml:21:7-41
+92        android:label="@string/app_name"
+92-->/Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/android/app/src/main/AndroidManifest.xml:20:7-39
+93        android:roundIcon="@mipmap/ic_launcher_round"
+93-->/Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/android/app/src/main/AndroidManifest.xml:22:7-52
+94        android:theme="@style/AppTheme"
+94-->/Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/android/app/src/main/AndroidManifest.xml:25:7-38
+95        android:usesCleartextTraffic="true" >
+95-->/Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/android/app/src/main/AndroidManifest.xml:24:7-42
+96        <activity
+96-->/Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/android/app/src/main/AndroidManifest.xml:26:7-41:18
+97            android:name="com.eltutor.MainActivity"
+97-->/Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/android/app/src/main/AndroidManifest.xml:27:9-37
+98            android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+98-->/Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/android/app/src/main/AndroidManifest.xml:29:9-118
+99            android:exported="true"
+99-->/Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/android/app/src/main/AndroidManifest.xml:33:9-32
+100            android:label="@string/app_name"
+100-->/Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/android/app/src/main/AndroidManifest.xml:28:9-41
+101            android:launchMode="singleTask"
+101-->/Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/android/app/src/main/AndroidManifest.xml:30:9-40
+102            android:screenOrientation="portrait"
+102-->/Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/android/app/src/main/AndroidManifest.xml:31:9-45
+103            android:windowSoftInputMode="adjustResize" >
+103-->/Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/android/app/src/main/AndroidManifest.xml:32:9-51
+104            <intent-filter>
+104-->/Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/android/app/src/main/AndroidManifest.xml:34:9-37:25
+105                <action android:name="android.intent.action.MAIN" />
+105-->/Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/android/app/src/main/AndroidManifest.xml:35:13-65
+105-->/Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/android/app/src/main/AndroidManifest.xml:35:21-62
+106
+107                <category android:name="android.intent.category.LAUNCHER" />
+107-->/Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/android/app/src/main/AndroidManifest.xml:36:13-73
+107-->/Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/android/app/src/main/AndroidManifest.xml:36:23-70
+108            </intent-filter>
+109
+110            <meta-data
+110-->/Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/android/app/src/main/AndroidManifest.xml:38:10-40:66
+111                android:name="com.google.android.geo.API_KEY"
+111-->/Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/android/app/src/main/AndroidManifest.xml:39:9-54
+112                android:value="AIzaSyB_r8riU_zCwCGZLQeqM8I8f-QO3_jAANk" />
+112-->/Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/android/app/src/main/AndroidManifest.xml:40:9-64
+113        </activity>
+114
+115        <service
+115-->[:react-native-firebase_messaging] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:12:9-14:40
+116            android:name="io.invertase.firebase.messaging.ReactNativeFirebaseMessagingHeadlessService"
+116-->[:react-native-firebase_messaging] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:13:13-103
+117            android:exported="false" />
+117-->[:react-native-firebase_messaging] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:14:13-37
+118        <service
+118-->[:react-native-firebase_messaging] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:15:9-21:19
+119            android:name="io.invertase.firebase.messaging.ReactNativeFirebaseMessagingService"
+119-->[:react-native-firebase_messaging] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:16:13-95
+120            android:exported="false" >
+120-->[:react-native-firebase_messaging] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:17:13-37
+121            <intent-filter>
+121-->[:react-native-firebase_messaging] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:18:13-20:29
+122                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+122-->[:react-native-firebase_messaging] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:19:17-78
+122-->[:react-native-firebase_messaging] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:19:25-75
+123            </intent-filter>
+124        </service>
+125
+126        <receiver
+126-->[:react-native-firebase_messaging] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:23:9-30:20
+127            android:name="io.invertase.firebase.messaging.ReactNativeFirebaseMessagingReceiver"
+127-->[:react-native-firebase_messaging] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:24:13-96
+128            android:exported="true"
+128-->[:react-native-firebase_messaging] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:25:13-36
+129            android:permission="com.google.android.c2dm.permission.SEND" >
+129-->[:react-native-firebase_messaging] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:26:13-73
+130            <intent-filter>
+130-->[:react-native-firebase_messaging] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:27:13-29:29
+131                <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+131-->[:react-native-firebase_messaging] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:28:17-81
+131-->[:react-native-firebase_messaging] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:28:25-78
+132            </intent-filter>
+133        </receiver>
+134
+135        <meta-data
+135-->[:react-native-firebase_messaging] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:32:9-34:37
+136            android:name="delivery_metrics_exported_to_big_query_enabled"
+136-->[:react-native-firebase_messaging] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:33:13-74
+137            android:value="false" />
+137-->[:react-native-firebase_messaging] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:34:13-34
+138        <meta-data
+138-->[:react-native-firebase_messaging] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:35:9-37:36
+139            android:name="firebase_messaging_auto_init_enabled"
+139-->[:react-native-firebase_messaging] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:36:13-64
+140            android:value="true" />
+140-->[:react-native-firebase_messaging] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:37:13-33
+141        <meta-data
+141-->[:react-native-firebase_messaging] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:38:9-40:37
+142            android:name="firebase_messaging_notification_delegation_enabled"
+142-->[:react-native-firebase_messaging] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:39:13-78
+143            android:value="false" />
+143-->[:react-native-firebase_messaging] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:40:13-34
+144        <meta-data
+144-->[:react-native-firebase_messaging] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:41:9-43:32
+145            android:name="com.google.firebase.messaging.default_notification_channel_id"
+145-->[:react-native-firebase_messaging] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:42:13-89
+146            android:value="" />
+146-->[:react-native-firebase_messaging] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:43:13-29
+147        <meta-data
+147-->[:react-native-firebase_messaging] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:44:9-46:47
+148            android:name="com.google.firebase.messaging.default_notification_color"
+148-->[:react-native-firebase_messaging] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:45:13-84
+149            android:resource="@color/white" />
+149-->[:react-native-firebase_messaging] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:46:13-44
+150        <meta-data
+150-->[:react-native-firebase_app] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:9:9-11:36
+151            android:name="app_data_collection_default_enabled"
+151-->[:react-native-firebase_app] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:10:13-63
+152            android:value="true" />
+152-->[:react-native-firebase_app] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:11:13-33
+153
+154        <service
+154-->[:react-native-firebase_app] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:13:9-21:19
+155            android:name="com.google.firebase.components.ComponentDiscoveryService"
+155-->[:react-native-firebase_app] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:14:13-84
+156            android:directBootAware="true"
+156-->[:react-native-firebase_app] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:15:13-43
+157            android:exported="false" >
+157-->[:react-native-firebase_app] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:16:13-37
+158            <meta-data
+158-->[:react-native-firebase_app] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:18:13-20:85
+159                android:name="com.google.firebase.components:io.invertase.firebase.app.ReactNativeFirebaseAppRegistrar"
+159-->[:react-native-firebase_app] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:19:17-120
+160                android:value="com.google.firebase.components.ComponentRegistrar" />
+160-->[:react-native-firebase_app] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:20:17-82
+161            <meta-data
+161-->[com.google.firebase:firebase-messaging:25.0.1] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/dca0314f84d002584b158045db65be47/transformed/jetified-firebase-messaging-25.0.1/AndroidManifest.xml:57:13-59:85
+162                android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingKtxRegistrar"
+162-->[com.google.firebase:firebase-messaging:25.0.1] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/dca0314f84d002584b158045db65be47/transformed/jetified-firebase-messaging-25.0.1/AndroidManifest.xml:58:17-122
+163                android:value="com.google.firebase.components.ComponentRegistrar" />
+163-->[com.google.firebase:firebase-messaging:25.0.1] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/dca0314f84d002584b158045db65be47/transformed/jetified-firebase-messaging-25.0.1/AndroidManifest.xml:59:17-82
+164            <meta-data
+164-->[com.google.firebase:firebase-messaging:25.0.1] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/dca0314f84d002584b158045db65be47/transformed/jetified-firebase-messaging-25.0.1/AndroidManifest.xml:60:13-62:85
+165                android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar"
+165-->[com.google.firebase:firebase-messaging:25.0.1] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/dca0314f84d002584b158045db65be47/transformed/jetified-firebase-messaging-25.0.1/AndroidManifest.xml:61:17-119
+166                android:value="com.google.firebase.components.ComponentRegistrar" />
+166-->[com.google.firebase:firebase-messaging:25.0.1] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/dca0314f84d002584b158045db65be47/transformed/jetified-firebase-messaging-25.0.1/AndroidManifest.xml:62:17-82
+167            <meta-data
+167-->[com.google.firebase:firebase-installations:19.0.1] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/1e01abfa0b0ca19291c8f9d5bacb907d/transformed/jetified-firebase-installations-19.0.1/AndroidManifest.xml:15:13-17:85
+168                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar"
+168-->[com.google.firebase:firebase-installations:19.0.1] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/1e01abfa0b0ca19291c8f9d5bacb907d/transformed/jetified-firebase-installations-19.0.1/AndroidManifest.xml:16:17-130
+169                android:value="com.google.firebase.components.ComponentRegistrar" />
+169-->[com.google.firebase:firebase-installations:19.0.1] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/1e01abfa0b0ca19291c8f9d5bacb907d/transformed/jetified-firebase-installations-19.0.1/AndroidManifest.xml:17:17-82
+170            <meta-data
+170-->[com.google.firebase:firebase-installations:19.0.1] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/1e01abfa0b0ca19291c8f9d5bacb907d/transformed/jetified-firebase-installations-19.0.1/AndroidManifest.xml:18:13-20:85
+171                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar"
+171-->[com.google.firebase:firebase-installations:19.0.1] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/1e01abfa0b0ca19291c8f9d5bacb907d/transformed/jetified-firebase-installations-19.0.1/AndroidManifest.xml:19:17-127
+172                android:value="com.google.firebase.components.ComponentRegistrar" />
+172-->[com.google.firebase:firebase-installations:19.0.1] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/1e01abfa0b0ca19291c8f9d5bacb907d/transformed/jetified-firebase-installations-19.0.1/AndroidManifest.xml:20:17-82
+173            <meta-data
+173-->[com.google.firebase:firebase-common:22.0.1] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/87bf2c3d91303ed5cc2d0688a3865247/transformed/jetified-firebase-common-22.0.1/AndroidManifest.xml:35:13-37:85
+174                android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar"
+174-->[com.google.firebase:firebase-common:22.0.1] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/87bf2c3d91303ed5cc2d0688a3865247/transformed/jetified-firebase-common-22.0.1/AndroidManifest.xml:36:17-109
+175                android:value="com.google.firebase.components.ComponentRegistrar" />
+175-->[com.google.firebase:firebase-common:22.0.1] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/87bf2c3d91303ed5cc2d0688a3865247/transformed/jetified-firebase-common-22.0.1/AndroidManifest.xml:37:17-82
+176            <meta-data
+176-->[com.google.firebase:firebase-datatransport:18.2.0] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/5cbc6f073bd9d2276dba1c21451d9669/transformed/jetified-firebase-datatransport-18.2.0/AndroidManifest.xml:25:13-27:85
+177                android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar"
+177-->[com.google.firebase:firebase-datatransport:18.2.0] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/5cbc6f073bd9d2276dba1c21451d9669/transformed/jetified-firebase-datatransport-18.2.0/AndroidManifest.xml:26:17-115
+178                android:value="com.google.firebase.components.ComponentRegistrar" />
+178-->[com.google.firebase:firebase-datatransport:18.2.0] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/5cbc6f073bd9d2276dba1c21451d9669/transformed/jetified-firebase-datatransport-18.2.0/AndroidManifest.xml:27:17-82
+179        </service>
+180
+181        <provider
+181-->[:react-native-firebase_app] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:23:9-27:38
+182            android:name="io.invertase.firebase.app.ReactNativeFirebaseAppInitProvider"
+182-->[:react-native-firebase_app] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:24:13-88
+183            android:authorities="com.eltutor.reactnativefirebaseappinitprovider"
+183-->[:react-native-firebase_app] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:25:13-86
+184            android:exported="false"
+184-->[:react-native-firebase_app] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:26:13-37
+185            android:initOrder="99" />
+185-->[:react-native-firebase_app] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:27:13-35
+186        <provider
+186-->[:react-native-image-crop-picker] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/react-native-image-crop-picker/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:18:9-26:20
+187            android:name="com.reactnative.ivpusic.imagepicker.IvpusicImagePickerFileProvider"
+187-->[:react-native-image-crop-picker] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/react-native-image-crop-picker/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:19:13-94
+188            android:authorities="com.eltutor.provider"
+188-->[:react-native-image-crop-picker] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/react-native-image-crop-picker/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:20:13-60
+189            android:exported="false"
+189-->[:react-native-image-crop-picker] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/react-native-image-crop-picker/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:21:13-37
+190            android:grantUriPermissions="true" >
+190-->[:react-native-image-crop-picker] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/react-native-image-crop-picker/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:22:13-47
+191            <meta-data
+191-->[:react-native-image-crop-picker] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/react-native-image-crop-picker/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:23:13-25:78
+192                android:name="android.support.FILE_PROVIDER_PATHS"
+192-->[:react-native-image-crop-picker] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/react-native-image-crop-picker/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:24:17-67
+193                android:resource="@xml/ivpusic_imagepicker_provider_paths" />
+193-->[:react-native-image-crop-picker] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/react-native-image-crop-picker/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:25:17-75
+194        </provider>
+195
+196        <activity
+196-->[:react-native-image-crop-picker] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/react-native-image-crop-picker/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:28:9-30:72
+197            android:name="com.yalantis.ucrop.UCropActivity"
+197-->[:react-native-image-crop-picker] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/react-native-image-crop-picker/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:29:13-60
+198            android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
+198-->[:react-native-image-crop-picker] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/react-native-image-crop-picker/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:30:13-69
+199        <activity
+199-->[:react-native-razorpay] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/react-native-razorpay/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:8:9-10:86
+200            android:name="com.razorpay.CheckoutActivity"
+200-->[:react-native-razorpay] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/react-native-razorpay/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:9:13-57
+201            android:configChanges="keyboard|keyboardHidden|orientation|screenSize"
+201-->[:react-native-razorpay] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/react-native-razorpay/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:10:13-83
+202            android:exported="false"
+202-->[com.razorpay:standard-core:1.6.56] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/819d35fc39d87f1a5b202c7c87ec7b24/transformed/jetified-standard-core-1.6.56/AndroidManifest.xml:45:13-37
+203            android:theme="@style/CheckoutTheme" >
+203-->[com.razorpay:standard-core:1.6.56] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/819d35fc39d87f1a5b202c7c87ec7b24/transformed/jetified-standard-core-1.6.56/AndroidManifest.xml:46:13-49
+204            <intent-filter>
+204-->[com.razorpay:standard-core:1.6.56] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/819d35fc39d87f1a5b202c7c87ec7b24/transformed/jetified-standard-core-1.6.56/AndroidManifest.xml:47:13-49:29
+205                <action android:name="android.intent.action.MAIN" />
+205-->/Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/android/app/src/main/AndroidManifest.xml:35:13-65
+205-->/Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/android/app/src/main/AndroidManifest.xml:35:21-62
+206            </intent-filter>
+207        </activity>
+208        <activity
+208-->[com.facebook.react:react-android:0.74.7] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/c4d83ad8aab890a0f400e5dee644e36e/transformed/jetified-react-android-0.74.7-debug/AndroidManifest.xml:19:9-21:40
+209            android:name="com.facebook.react.devsupport.DevSettingsActivity"
+209-->[com.facebook.react:react-android:0.74.7] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/c4d83ad8aab890a0f400e5dee644e36e/transformed/jetified-react-android-0.74.7-debug/AndroidManifest.xml:20:13-77
+210            android:exported="false" />
+210-->[com.facebook.react:react-android:0.74.7] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/c4d83ad8aab890a0f400e5dee644e36e/transformed/jetified-react-android-0.74.7-debug/AndroidManifest.xml:21:13-37
+211
+212        <meta-data
+212-->[com.github.bumptech.glide:okhttp3-integration:4.12.0] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/2a3c2e01efcf550fb7785c0774b2ac51/transformed/jetified-okhttp3-integration-4.12.0/AndroidManifest.xml:11:9-13:43
+213            android:name="com.bumptech.glide.integration.okhttp3.OkHttpGlideModule"
+213-->[com.github.bumptech.glide:okhttp3-integration:4.12.0] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/2a3c2e01efcf550fb7785c0774b2ac51/transformed/jetified-okhttp3-integration-4.12.0/AndroidManifest.xml:12:13-84
+214            android:value="GlideModule" />
+214-->[com.github.bumptech.glide:okhttp3-integration:4.12.0] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/2a3c2e01efcf550fb7785c0774b2ac51/transformed/jetified-okhttp3-integration-4.12.0/AndroidManifest.xml:13:13-40
+215
+216        <provider
+216-->[com.razorpay:standard-core:1.6.56] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/819d35fc39d87f1a5b202c7c87ec7b24/transformed/jetified-standard-core-1.6.56/AndroidManifest.xml:52:9-60:20
+217            android:name="androidx.startup.InitializationProvider"
+217-->[com.razorpay:standard-core:1.6.56] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/819d35fc39d87f1a5b202c7c87ec7b24/transformed/jetified-standard-core-1.6.56/AndroidManifest.xml:53:13-67
+218            android:authorities="com.eltutor.androidx-startup"
+218-->[com.razorpay:standard-core:1.6.56] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/819d35fc39d87f1a5b202c7c87ec7b24/transformed/jetified-standard-core-1.6.56/AndroidManifest.xml:54:13-68
+219            android:exported="false" >
+219-->[com.razorpay:standard-core:1.6.56] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/819d35fc39d87f1a5b202c7c87ec7b24/transformed/jetified-standard-core-1.6.56/AndroidManifest.xml:55:13-37
+220            <meta-data
+220-->[com.razorpay:standard-core:1.6.56] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/819d35fc39d87f1a5b202c7c87ec7b24/transformed/jetified-standard-core-1.6.56/AndroidManifest.xml:57:13-59:52
+221                android:name="com.razorpay.RazorpayInitializer"
+221-->[com.razorpay:standard-core:1.6.56] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/819d35fc39d87f1a5b202c7c87ec7b24/transformed/jetified-standard-core-1.6.56/AndroidManifest.xml:58:17-64
+222                android:value="androidx.startup" />
+222-->[com.razorpay:standard-core:1.6.56] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/819d35fc39d87f1a5b202c7c87ec7b24/transformed/jetified-standard-core-1.6.56/AndroidManifest.xml:59:17-49
+223            <meta-data
+223-->[androidx.emoji2:emoji2:1.2.0] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/c7ee368434f4ab9e9626d2ca15293600/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+224                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+224-->[androidx.emoji2:emoji2:1.2.0] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/c7ee368434f4ab9e9626d2ca15293600/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:30:17-75
+225                android:value="androidx.startup" />
+225-->[androidx.emoji2:emoji2:1.2.0] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/c7ee368434f4ab9e9626d2ca15293600/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:31:17-49
+226            <meta-data
+226-->[androidx.lifecycle:lifecycle-process:2.6.1] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/8cc816685c7cbbe8a7f68c2622212b2b/transformed/jetified-lifecycle-process-2.6.1/AndroidManifest.xml:29:13-31:52
+227                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+227-->[androidx.lifecycle:lifecycle-process:2.6.1] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/8cc816685c7cbbe8a7f68c2622212b2b/transformed/jetified-lifecycle-process-2.6.1/AndroidManifest.xml:30:17-78
+228                android:value="androidx.startup" />
+228-->[androidx.lifecycle:lifecycle-process:2.6.1] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/8cc816685c7cbbe8a7f68c2622212b2b/transformed/jetified-lifecycle-process-2.6.1/AndroidManifest.xml:31:17-49
+229            <meta-data
+229-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/2f20adb7ea2a36227763cefb5ebcc6da/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+230                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+230-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/2f20adb7ea2a36227763cefb5ebcc6da/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
+231                android:value="androidx.startup" />
+231-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/2f20adb7ea2a36227763cefb5ebcc6da/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+232        </provider>
+233
+234        <activity
+234-->[com.razorpay:standard-core:1.6.56] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/819d35fc39d87f1a5b202c7c87ec7b24/transformed/jetified-standard-core-1.6.56/AndroidManifest.xml:62:9-65:75
+235            android:name="com.razorpay.MagicXActivity"
+235-->[com.razorpay:standard-core:1.6.56] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/819d35fc39d87f1a5b202c7c87ec7b24/transformed/jetified-standard-core-1.6.56/AndroidManifest.xml:63:13-55
+236            android:exported="false"
+236-->[com.razorpay:standard-core:1.6.56] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/819d35fc39d87f1a5b202c7c87ec7b24/transformed/jetified-standard-core-1.6.56/AndroidManifest.xml:64:13-37
+237            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+237-->[com.razorpay:standard-core:1.6.56] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/819d35fc39d87f1a5b202c7c87ec7b24/transformed/jetified-standard-core-1.6.56/AndroidManifest.xml:65:13-72
+238
+239        <meta-data
+239-->[com.razorpay:standard-core:1.6.56] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/819d35fc39d87f1a5b202c7c87ec7b24/transformed/jetified-standard-core-1.6.56/AndroidManifest.xml:67:9-69:58
+240            android:name="com.razorpay.plugin.googlepay_all"
+240-->[com.razorpay:standard-core:1.6.56] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/819d35fc39d87f1a5b202c7c87ec7b24/transformed/jetified-standard-core-1.6.56/AndroidManifest.xml:68:13-61
+241            android:value="com.razorpay.RzpGpayMerged" />
+241-->[com.razorpay:standard-core:1.6.56] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/819d35fc39d87f1a5b202c7c87ec7b24/transformed/jetified-standard-core-1.6.56/AndroidManifest.xml:69:13-55
+242
+243        <activity
+243-->[com.google.android.gms:play-services-auth:21.4.0] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/0a27f7555eb0fc04bba1281fc0c39588/transformed/jetified-play-services-auth-21.4.0/AndroidManifest.xml:23:9-27:75
+244            android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity"
+244-->[com.google.android.gms:play-services-auth:21.4.0] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/0a27f7555eb0fc04bba1281fc0c39588/transformed/jetified-play-services-auth-21.4.0/AndroidManifest.xml:24:13-93
+245            android:excludeFromRecents="true"
+245-->[com.google.android.gms:play-services-auth:21.4.0] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/0a27f7555eb0fc04bba1281fc0c39588/transformed/jetified-play-services-auth-21.4.0/AndroidManifest.xml:25:13-46
+246            android:exported="false"
+246-->[com.google.android.gms:play-services-auth:21.4.0] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/0a27f7555eb0fc04bba1281fc0c39588/transformed/jetified-play-services-auth-21.4.0/AndroidManifest.xml:26:13-37
+247            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+247-->[com.google.android.gms:play-services-auth:21.4.0] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/0a27f7555eb0fc04bba1281fc0c39588/transformed/jetified-play-services-auth-21.4.0/AndroidManifest.xml:27:13-72
+248        <!--
+249            Service handling Google Sign-In user revocation. For apps that do not integrate with
+250            Google Sign-In, this service will never be started.
+251        -->
+252        <service
+252-->[com.google.android.gms:play-services-auth:21.4.0] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/0a27f7555eb0fc04bba1281fc0c39588/transformed/jetified-play-services-auth-21.4.0/AndroidManifest.xml:33:9-37:51
+253            android:name="com.google.android.gms.auth.api.signin.RevocationBoundService"
+253-->[com.google.android.gms:play-services-auth:21.4.0] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/0a27f7555eb0fc04bba1281fc0c39588/transformed/jetified-play-services-auth-21.4.0/AndroidManifest.xml:34:13-89
+254            android:exported="true"
+254-->[com.google.android.gms:play-services-auth:21.4.0] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/0a27f7555eb0fc04bba1281fc0c39588/transformed/jetified-play-services-auth-21.4.0/AndroidManifest.xml:35:13-36
+255            android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION"
+255-->[com.google.android.gms:play-services-auth:21.4.0] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/0a27f7555eb0fc04bba1281fc0c39588/transformed/jetified-play-services-auth-21.4.0/AndroidManifest.xml:36:13-107
+256            android:visibleToInstantApps="true" />
+256-->[com.google.android.gms:play-services-auth:21.4.0] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/0a27f7555eb0fc04bba1281fc0c39588/transformed/jetified-play-services-auth-21.4.0/AndroidManifest.xml:37:13-48
+257
+258        <receiver
+258-->[com.google.firebase:firebase-messaging:25.0.1] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/dca0314f84d002584b158045db65be47/transformed/jetified-firebase-messaging-25.0.1/AndroidManifest.xml:29:9-40:20
+259            android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver"
+259-->[com.google.firebase:firebase-messaging:25.0.1] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/dca0314f84d002584b158045db65be47/transformed/jetified-firebase-messaging-25.0.1/AndroidManifest.xml:30:13-78
+260            android:exported="true"
+260-->[com.google.firebase:firebase-messaging:25.0.1] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/dca0314f84d002584b158045db65be47/transformed/jetified-firebase-messaging-25.0.1/AndroidManifest.xml:31:13-36
+261            android:permission="com.google.android.c2dm.permission.SEND" >
+261-->[com.google.firebase:firebase-messaging:25.0.1] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/dca0314f84d002584b158045db65be47/transformed/jetified-firebase-messaging-25.0.1/AndroidManifest.xml:32:13-73
+262            <intent-filter>
+262-->[:react-native-firebase_messaging] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:27:13-29:29
+263                <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+263-->[:react-native-firebase_messaging] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:28:17-81
+263-->[:react-native-firebase_messaging] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:28:25-78
+264            </intent-filter>
+265
+266            <meta-data
+266-->[com.google.firebase:firebase-messaging:25.0.1] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/dca0314f84d002584b158045db65be47/transformed/jetified-firebase-messaging-25.0.1/AndroidManifest.xml:37:13-39:40
+267                android:name="com.google.android.gms.cloudmessaging.FINISHED_AFTER_HANDLED"
+267-->[com.google.firebase:firebase-messaging:25.0.1] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/dca0314f84d002584b158045db65be47/transformed/jetified-firebase-messaging-25.0.1/AndroidManifest.xml:38:17-92
+268                android:value="true" />
+268-->[com.google.firebase:firebase-messaging:25.0.1] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/dca0314f84d002584b158045db65be47/transformed/jetified-firebase-messaging-25.0.1/AndroidManifest.xml:39:17-37
+269        </receiver>
+270        <!--
+271             FirebaseMessagingService performs security checks at runtime,
+272             but set to not exported to explicitly avoid allowing another app to call it.
+273        -->
+274        <service
+274-->[com.google.firebase:firebase-messaging:25.0.1] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/dca0314f84d002584b158045db65be47/transformed/jetified-firebase-messaging-25.0.1/AndroidManifest.xml:46:9-53:19
+275            android:name="com.google.firebase.messaging.FirebaseMessagingService"
+275-->[com.google.firebase:firebase-messaging:25.0.1] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/dca0314f84d002584b158045db65be47/transformed/jetified-firebase-messaging-25.0.1/AndroidManifest.xml:47:13-82
+276            android:directBootAware="true"
+276-->[com.google.firebase:firebase-messaging:25.0.1] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/dca0314f84d002584b158045db65be47/transformed/jetified-firebase-messaging-25.0.1/AndroidManifest.xml:48:13-43
+277            android:exported="false" >
+277-->[com.google.firebase:firebase-messaging:25.0.1] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/dca0314f84d002584b158045db65be47/transformed/jetified-firebase-messaging-25.0.1/AndroidManifest.xml:49:13-37
+278            <intent-filter android:priority="-500" >
+278-->[:react-native-firebase_messaging] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:18:13-20:29
+279                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+279-->[:react-native-firebase_messaging] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:19:17-78
+279-->[:react-native-firebase_messaging] /Users/sndigitechpvtltd/Downloads/Parmod/EL-Tutor-app/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:19:25-75
+280            </intent-filter>
+281        </service> <!-- Needs to be explicitly declared on P+ -->
+282        <uses-library
+282-->[com.google.android.gms:play-services-maps:17.0.0] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/57978269cca029fd439cc27f8328dfc0/transformed/jetified-play-services-maps-17.0.0/AndroidManifest.xml:33:9-35:40
+283            android:name="org.apache.http.legacy"
+283-->[com.google.android.gms:play-services-maps:17.0.0] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/57978269cca029fd439cc27f8328dfc0/transformed/jetified-play-services-maps-17.0.0/AndroidManifest.xml:34:13-50
+284            android:required="false" />
+284-->[com.google.android.gms:play-services-maps:17.0.0] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/57978269cca029fd439cc27f8328dfc0/transformed/jetified-play-services-maps-17.0.0/AndroidManifest.xml:35:13-37
+285
+286        <activity
+286-->[com.google.android.gms:play-services-base:18.5.0] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/f51891fdc036578bbbbef379a77b87d8/transformed/jetified-play-services-base-18.5.0/AndroidManifest.xml:5:9-173
+287            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+287-->[com.google.android.gms:play-services-base:18.5.0] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/f51891fdc036578bbbbef379a77b87d8/transformed/jetified-play-services-base-18.5.0/AndroidManifest.xml:5:19-85
+288            android:exported="false"
+288-->[com.google.android.gms:play-services-base:18.5.0] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/f51891fdc036578bbbbef379a77b87d8/transformed/jetified-play-services-base-18.5.0/AndroidManifest.xml:5:146-170
+289            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+289-->[com.google.android.gms:play-services-base:18.5.0] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/f51891fdc036578bbbbef379a77b87d8/transformed/jetified-play-services-base-18.5.0/AndroidManifest.xml:5:86-145
+290
+291        <provider
+291-->[com.google.firebase:firebase-common:22.0.1] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/87bf2c3d91303ed5cc2d0688a3865247/transformed/jetified-firebase-common-22.0.1/AndroidManifest.xml:23:9-28:39
+292            android:name="com.google.firebase.provider.FirebaseInitProvider"
+292-->[com.google.firebase:firebase-common:22.0.1] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/87bf2c3d91303ed5cc2d0688a3865247/transformed/jetified-firebase-common-22.0.1/AndroidManifest.xml:24:13-77
+293            android:authorities="com.eltutor.firebaseinitprovider"
+293-->[com.google.firebase:firebase-common:22.0.1] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/87bf2c3d91303ed5cc2d0688a3865247/transformed/jetified-firebase-common-22.0.1/AndroidManifest.xml:25:13-72
+294            android:directBootAware="true"
+294-->[com.google.firebase:firebase-common:22.0.1] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/87bf2c3d91303ed5cc2d0688a3865247/transformed/jetified-firebase-common-22.0.1/AndroidManifest.xml:26:13-43
+295            android:exported="false"
+295-->[com.google.firebase:firebase-common:22.0.1] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/87bf2c3d91303ed5cc2d0688a3865247/transformed/jetified-firebase-common-22.0.1/AndroidManifest.xml:27:13-37
+296            android:initOrder="100" />
+296-->[com.google.firebase:firebase-common:22.0.1] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/87bf2c3d91303ed5cc2d0688a3865247/transformed/jetified-firebase-common-22.0.1/AndroidManifest.xml:28:13-36
+297
+298        <meta-data
+298-->[com.google.android.gms:play-services-basement:18.5.0] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/7ceccf732d79547f88c42eadedcfd141/transformed/jetified-play-services-basement-18.5.0/AndroidManifest.xml:21:9-23:69
+299            android:name="com.google.android.gms.version"
+299-->[com.google.android.gms:play-services-basement:18.5.0] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/7ceccf732d79547f88c42eadedcfd141/transformed/jetified-play-services-basement-18.5.0/AndroidManifest.xml:22:13-58
+300            android:value="@integer/google_play_services_version" />
+300-->[com.google.android.gms:play-services-basement:18.5.0] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/7ceccf732d79547f88c42eadedcfd141/transformed/jetified-play-services-basement-18.5.0/AndroidManifest.xml:23:13-66
+301
+302        <receiver
+302-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/2f20adb7ea2a36227763cefb5ebcc6da/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+303            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+303-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/2f20adb7ea2a36227763cefb5ebcc6da/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+304            android:directBootAware="false"
+304-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/2f20adb7ea2a36227763cefb5ebcc6da/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+305            android:enabled="true"
+305-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/2f20adb7ea2a36227763cefb5ebcc6da/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+306            android:exported="true"
+306-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/2f20adb7ea2a36227763cefb5ebcc6da/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+307            android:permission="android.permission.DUMP" >
+307-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/2f20adb7ea2a36227763cefb5ebcc6da/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+308            <intent-filter>
+308-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/2f20adb7ea2a36227763cefb5ebcc6da/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+309                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+309-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/2f20adb7ea2a36227763cefb5ebcc6da/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+309-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/2f20adb7ea2a36227763cefb5ebcc6da/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+310            </intent-filter>
+311            <intent-filter>
+311-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/2f20adb7ea2a36227763cefb5ebcc6da/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+312                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+312-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/2f20adb7ea2a36227763cefb5ebcc6da/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+312-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/2f20adb7ea2a36227763cefb5ebcc6da/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+313            </intent-filter>
+314            <intent-filter>
+314-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/2f20adb7ea2a36227763cefb5ebcc6da/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+315                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+315-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/2f20adb7ea2a36227763cefb5ebcc6da/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+315-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/2f20adb7ea2a36227763cefb5ebcc6da/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+316            </intent-filter>
+317            <intent-filter>
+317-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/2f20adb7ea2a36227763cefb5ebcc6da/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+318                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+318-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/2f20adb7ea2a36227763cefb5ebcc6da/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+318-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/2f20adb7ea2a36227763cefb5ebcc6da/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:50:25-92
+319            </intent-filter>
+320        </receiver>
+321
+322        <service
+322-->[com.google.android.datatransport:transport-backend-cct:3.1.9] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/5941fcf7ee289820e337f2b60d83e59d/transformed/jetified-transport-backend-cct-3.1.9/AndroidManifest.xml:28:9-34:19
+323            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+323-->[com.google.android.datatransport:transport-backend-cct:3.1.9] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/5941fcf7ee289820e337f2b60d83e59d/transformed/jetified-transport-backend-cct-3.1.9/AndroidManifest.xml:29:13-103
+324            android:exported="false" >
+324-->[com.google.android.datatransport:transport-backend-cct:3.1.9] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/5941fcf7ee289820e337f2b60d83e59d/transformed/jetified-transport-backend-cct-3.1.9/AndroidManifest.xml:30:13-37
+325            <meta-data
+325-->[com.google.android.datatransport:transport-backend-cct:3.1.9] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/5941fcf7ee289820e337f2b60d83e59d/transformed/jetified-transport-backend-cct-3.1.9/AndroidManifest.xml:31:13-33:39
+326                android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+326-->[com.google.android.datatransport:transport-backend-cct:3.1.9] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/5941fcf7ee289820e337f2b60d83e59d/transformed/jetified-transport-backend-cct-3.1.9/AndroidManifest.xml:32:17-94
+327                android:value="cct" />
+327-->[com.google.android.datatransport:transport-backend-cct:3.1.9] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/5941fcf7ee289820e337f2b60d83e59d/transformed/jetified-transport-backend-cct-3.1.9/AndroidManifest.xml:33:17-36
+328        </service>
+329        <service
+329-->[com.google.android.datatransport:transport-runtime:3.1.9] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/60e918780aeee392e9a0437ce6391d96/transformed/jetified-transport-runtime-3.1.9/AndroidManifest.xml:26:9-30:19
+330            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+330-->[com.google.android.datatransport:transport-runtime:3.1.9] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/60e918780aeee392e9a0437ce6391d96/transformed/jetified-transport-runtime-3.1.9/AndroidManifest.xml:27:13-117
+331            android:exported="false"
+331-->[com.google.android.datatransport:transport-runtime:3.1.9] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/60e918780aeee392e9a0437ce6391d96/transformed/jetified-transport-runtime-3.1.9/AndroidManifest.xml:28:13-37
+332            android:permission="android.permission.BIND_JOB_SERVICE" >
+332-->[com.google.android.datatransport:transport-runtime:3.1.9] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/60e918780aeee392e9a0437ce6391d96/transformed/jetified-transport-runtime-3.1.9/AndroidManifest.xml:29:13-69
+333        </service>
+334
+335        <receiver
+335-->[com.google.android.datatransport:transport-runtime:3.1.9] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/60e918780aeee392e9a0437ce6391d96/transformed/jetified-transport-runtime-3.1.9/AndroidManifest.xml:32:9-34:40
+336            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+336-->[com.google.android.datatransport:transport-runtime:3.1.9] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/60e918780aeee392e9a0437ce6391d96/transformed/jetified-transport-runtime-3.1.9/AndroidManifest.xml:33:13-132
+337            android:exported="false" />
+337-->[com.google.android.datatransport:transport-runtime:3.1.9] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/60e918780aeee392e9a0437ce6391d96/transformed/jetified-transport-runtime-3.1.9/AndroidManifest.xml:34:13-37
+338
+339        <meta-data
+339-->[com.facebook.soloader:soloader:0.10.5] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/0dfe297b3d803936387157cc33782b36/transformed/jetified-soloader-0.10.5/AndroidManifest.xml:12:9-14:37
+340            android:name="com.facebook.soloader.enabled"
+340-->[com.facebook.soloader:soloader:0.10.5] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/0dfe297b3d803936387157cc33782b36/transformed/jetified-soloader-0.10.5/AndroidManifest.xml:13:13-57
+341            android:value="false" />
+341-->[com.facebook.soloader:soloader:0.10.5] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/0dfe297b3d803936387157cc33782b36/transformed/jetified-soloader-0.10.5/AndroidManifest.xml:14:13-34
+342
+343        <activity
+343-->[com.jakewharton:process-phoenix:2.1.2] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/79fb40e236dd6be3c21b61bf36699b7f/transformed/jetified-process-phoenix-2.1.2/AndroidManifest.xml:8:9-12:75
+344            android:name="com.jakewharton.processphoenix.ProcessPhoenix"
+344-->[com.jakewharton:process-phoenix:2.1.2] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/79fb40e236dd6be3c21b61bf36699b7f/transformed/jetified-process-phoenix-2.1.2/AndroidManifest.xml:9:13-73
+345            android:exported="false"
+345-->[com.jakewharton:process-phoenix:2.1.2] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/79fb40e236dd6be3c21b61bf36699b7f/transformed/jetified-process-phoenix-2.1.2/AndroidManifest.xml:10:13-37
+346            android:process=":phoenix"
+346-->[com.jakewharton:process-phoenix:2.1.2] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/79fb40e236dd6be3c21b61bf36699b7f/transformed/jetified-process-phoenix-2.1.2/AndroidManifest.xml:11:13-39
+347            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+347-->[com.jakewharton:process-phoenix:2.1.2] /Users/sndigitechpvtltd/.gradle/caches/transforms-4/79fb40e236dd6be3c21b61bf36699b7f/transformed/jetified-process-phoenix-2.1.2/AndroidManifest.xml:12:13-72
+348    </application>
+349
+350</manifest>

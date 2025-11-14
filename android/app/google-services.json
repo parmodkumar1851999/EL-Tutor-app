@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1016412427623",
+    "project_id": "el-tutor-4d222",
+    "storage_bucket": "el-tutor-4d222.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1016412427623:android:2710b1c83ac44387b60bc2",
+        "android_client_info": {
+          "package_name": "com.eltutor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDc6ev03dwKsaDLtPf4qppzZtlQRxKeZNA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
